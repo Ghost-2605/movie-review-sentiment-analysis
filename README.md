@@ -63,7 +63,7 @@ The Streamlit application allows users to:
 - Get a Positive or Negative sentiment prediction.
 - View the prediction through a simple user interface.
 
-"App Screenshot" (images/app_screenshot.png)
+"App Screenshot" (app_screenshot.png)
 
 How to Run
 
